@@ -1,0 +1,57 @@
+body {
+  background: linear-gradient(#00b3b3, #008080);
+  color: #004d4d;
+  background-size: cover;
+  font-family: Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+    sans-serif;
+  font-weight: bold;
+  text-align: center;
+}
+
+h1 {
+  font-size: 60px !important;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 40px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+button {
+  border: none;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  font-weight: bold;
+  width: 200px;
+  margin-bottom: 5px;
+  border: #008080 solid 2px;
+  border-radius: 5px;
+}
+
+#increment-btn {
+  background: #ffffcc;
+  color: #009999;
+}
+
+#save-btn {
+  background: #ff9999;
+  color: #004d4d;
+}
+
+#total {
+  color: #009999;
+  text-shadow: 1px 1px 2px #006666;
+  font-size: 40px;
+}
+.container {
+  background: #99ffff;
+  max-width: 500px;
+  min-height: 350px;
+  max-height: 350px;
+  margin: auto;
+  border: 3px solid #004d4d;
+  border-radius: 50px;
+}
